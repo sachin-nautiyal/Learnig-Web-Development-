@@ -1,0 +1,26 @@
+#box1{
+    height: 50px;
+    width:50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    /* background-color: grey; */
+    border-radius: 50%;
+    border: 5px solid gray;
+    border-top: 5px solid rgba(27, 26, 26, 0.641);
+    animation-name: rotation;
+    animation-duration: 3s;
+    animation-delay: 0ms;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+
+}
+
+@keyframes rotation{
+   form{
+    rotate: 0deg;
+   }
+   to{
+    rotate: 360deg;
+   }
+}
