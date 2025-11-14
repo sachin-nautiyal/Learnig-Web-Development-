@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.section1{
+    background-color: #1f2937;
+    color: white;
+    font-family :Roboto,sans-serif, Arial;
+    padding: 10px 30px 0px 30px;
+}
+ header nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+ }
+
+ .logo{
+    font-size: 24px;
+    font-weight: bold;
+ }
+
+ li{
+    list-style: none;
+ }
+
+nav div ul {
+    font-size:small;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+ }
+
+ main{
+    margin: 40px 0px;
+    padding: 40px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+ }
+
+ main div{
+    flex: 1;
+ }
+
+ .picture-container{
+    width: 30px;
+    height: 200px;
+    background-color: gray;
+ }
+
+ button{
+    padding: 10px 20px;
+    margin: 20px 0px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+ }
+
+ .section2 > h2{
+    text-align: center;
+ }
+
+ .container-box{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px;
+    padding: 20px 20px;
+ }
+
+.container-box > div{
+    /* border: 2px solid red; */
+    padding: 10px;
+    width: 100px;
+}
+
+.box{
+    flex: 1;
+    border: 2px solid blue;
+    height: 50px;
+}
+
+.section3{
+    background-color: #e5e7eb;
+    font-size: 16px;
+    padding: 40px 100px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.quote-author{
+    text-align: right;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.section4{
+    padding: 40px 40px;
+    font-size: 16px;
+}
+
+.section4-box{
+    background-color: rgba(37, 37, 239, 0.673);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 0px auto;
+}
+
+.action{
+    flex: 1;
+    color: white;
+    padding: 20px;
+
+}
+.section4-button button{ 
+    padding: 10px 20px;
+    margin: 20px 10px;
+    border: 2px solid white;
+}
+
+footer{
+    height: 60px;
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
